@@ -1,0 +1,35 @@
+# Local secrets
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+*.egg-info/
+
+# Local model/runtime caches
+.cache/
+*.onnx
+
+# Local source images/PDFs are intentionally not committed.
+input/*
+!input/.gitkeep
+
+# Keep generated Markdown reports, but not image intermediates.
+output/*
+!output/.gitkeep
+!output/*.md
+output/preprocessed/
+
+# Agent/local working notes
+task_plan.md
+findings.md
+progress.md
+
+# Legacy local copies; references/ is the canonical gold-reference folder.
+gold_references/
+
+# Local delivery bundle with source images.
+回報給老師/

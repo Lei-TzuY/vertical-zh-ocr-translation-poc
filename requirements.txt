@@ -1,0 +1,29 @@
+# ============================================================
+#  requirements.txt
+#  完全本地 / open-source OCR pipeline
+#  安裝：python -m pip install -r requirements.txt
+# ============================================================
+
+# ---------- 核心 ----------
+python-dotenv>=1.0.0
+Pillow>=10.0.0
+numpy>=1.24.0
+opencv-python>=4.8.0
+PyMuPDF>=1.24.0
+requests>=2.31.0
+
+# ---------- PaddleOCR 主流程 ----------
+# 若 paddlepaddle 直接安裝失敗，請依 Paddle 官方 CPU/GPU 指令安裝。
+paddleocr>=3.0.0
+paddlepaddle>=3.0.0
+
+# ---------- Surya OCR/layout benchmark ----------
+# Surya v2 需要本地 inference backend（vllm 或 llama.cpp/llama-server）。
+surya-ocr>=0.9.0
+
+# 注意：
+# - 不使用 Gemini / OpenAI / Claude / Mistral API。
+# - Qwen3.5:27b 與 Qwen-VL 透過本地 Ollama 執行，不是 pip 套件。
+#   例：
+#     ollama pull qwen3.5:27b
+#     ollama pull qwen2.5vl:7b
